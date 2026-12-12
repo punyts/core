@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- **Licensed under Apache-2.0 instead of MIT.** Apache-2.0 is as permissive as MIT and adds a patent grant. Releases
+  before this one remain under MIT.
 - **A category list may name a family, and `isReported` says whether a category goes out.** `stateui.*` in the
   reporter's or a listener's categories takes every category that starts with `stateui.` (`categoryMatches`), and
   `isReported(category)` answers whether a report of it would reach a listener now, so a hot path skips building its
